@@ -1,5 +1,7 @@
 # imageupg-mcp
 
+[![imageupg-mcp MCP server](https://glama.ai/mcp/servers/nefrvadim6-netizen/imageupg-mcp/badges/score.svg)](https://glama.ai/mcp/servers/nefrvadim6-netizen/imageupg-mcp)
+
 An MCP server for [ImageUpg](https://www.imageupg.com). It lets Claude, Cursor and other MCP clients upscale images 2×, 4× or 8×.
 
 It runs locally over stdio. It sends your image to the ImageUpg API and saves the result to disk.
@@ -101,3 +103,7 @@ node dist/index.js
 ## License
 
 MIT
+
+## Glama
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/nefrvadim6-netizen/imageupg-mcp). There you can browse its tools, check its quality score and try it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before you install it.
